@@ -1,0 +1,8 @@
+numpy
+opencv-python
+mediapipe
+deepface
+tf-keras
+fastapi
+uvicorn
+python-multipart
